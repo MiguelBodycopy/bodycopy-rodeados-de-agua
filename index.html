@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pensamiento creativo para mercados turísticos — Bodycopy</title>
+  <meta name="description" content="Agencia de publicidad con 20 años de experiencia en mercados turísticos. Pensamiento creativo para marcas rodeadas de agua.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter+Tight:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #0d0d0d;
+      --dark: #141414;
+      --white: #ffffff;
+      --cream: #e3dedd;
+      --grey: #666666;
+      --lgrey: #c7bfbb;
+      --rule: #2a2a2a;
+      --wa: #25d366;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--black); color: var(--white); font-family: Arial, Helvetica, sans-serif; line-height: 1.17; -webkit-font-smoothing: antialiased; }
+    a { color: inherit; text-decoration: none; }
+    .navbar { position: sticky; top: 0; z-index: 100; background: var(--black); border-bottom: 1px solid var(--rule); display: flex; align-items: center; justify-content: space-between; padding: 0 40px; height: 72px; }
+    .navbar-logo img { height: 40px; width: auto; display: block; }
+    .navbar-links { display: flex; align-items: center; gap: 32px; list-style: none; margin: 0; padding: 0; }
+    .navbar-links a { font-size: 13px; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; color: var(--lgrey); transition: color 0.2s; }
+    .navbar-links a:hover { color: var(--white); }
+    .navbar-social { display: flex; align-items: center; gap: 16px; }
+    .navbar-social a { color: var(--lgrey); transition: color 0.2s; }
+    .navbar-social a:hover { color: var(--white); }
+    .navbar-social svg { display: block; }
+    .navbar-cta { display: inline-flex; align-items: center; justify-content: center; padding: 10px 24px; background: var(--white); color: var(--black); font-size: 13px; font-weight: 700; border: 1px solid var(--white); transition: background 0.2s, color 0.2s; }
+    .navbar-cta:hover { background: transparent; color: var(--white); }
+    .navbar-right { display: flex; align-items: center; gap: 20px; }
+    .container { max-width: 1080px; margin: 0 auto; padding: 0 40px; }
+    section { padding: 96px 0; border-bottom: 1px solid var(--rule); }
+    #momento, #clientes { background: var(--dark); }
+    .section-tag, .hero-label, .momento-label, .alt-label { font-size: 0.8333rem; font-weight: 700; color: var(--grey); letter-spacing: 0; text-transform: none; }
+    .hero-label { margin-bottom: 40px; }
+    h1, h2, h3 { font-family: 'Inter Tight', Arial, sans-serif; font-weight: 400; margin: 0; }
+    h1 { font-size: clamp(48px, 7vw, 88px); line-height: 1.05; color: var(--lgrey); margin-bottom: 48px; }
+    h2 { font-size: clamp(32px, 4vw, 48px); color: var(--lgrey); margin-bottom: 32px; }
+    .cream { color: var(--cream); }
+    #hero { padding: 96px 0; border-bottom: 1px solid var(--rule); }
+    .hero-ctas { display: flex; flex-wrap: wrap; gap: 14px; align-items: center; }
+    .btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; padding: 12px 28px; border: 1px solid var(--white); background: var(--white); color: var(--black); font-size: 13px; font-weight: 700; font-family: Arial, Helvetica, sans-serif; cursor: pointer; transition: background 0.2s, color 0.2s, border-color 0.2s; }
+    .btn:hover { background: transparent; color: var(--white); }
+    .btn-outline { background: transparent; color: var(--white); }
+    .btn-outline:hover { background: var(--white); color: var(--black); }
+    .btn-whatsapp { background: var(--wa); color: #000; border-color: var(--wa); }
+    .btn-whatsapp:hover { background: transparent; color: var(--wa); }
+    .momento-inner { display: grid; grid-template-columns: 1fr 2fr; gap: 80px; }
+    .momento-label { padding-top: 6px; margin: 0; align-self: start; }
+    .momento-content p { font-size: 17px; color: var(--lgrey); max-width: 560px; line-height: 1.6; }
+    .stats { display: flex; gap: 48px; margin-top: 56px; padding-top: 40px; border-top: 1px solid var(--rule); flex-wrap: wrap; }
+    .stat-num { font-family: 'Inter Tight', Arial, sans-serif; font-size: 42px; color: var(--cream); font-weight: 400; }
+    .stat-label { font-size: 13px; color: var(--grey); max-width: 120px; margin-top: 4px; }
+    .section-header { display: flex; justify-content: space-between; align-items: baseline; gap: 16px; margin-bottom: 64px; padding-bottom: 24px; border-bottom: 1px solid var(--rule); }
+    .section-header h2 { margin-bottom: 0; }
+    .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); }
+    .service-item { padding: 40px; border-right: 1px solid var(--rule); }
+    .service-item:last-child { border-right: none; }
+    .service-title { font-family: 'Inter Tight', Arial, sans-serif; font-size: 18px; font-weight: 400; margin-bottom: 16px; color: var(--white); }
+    .service-desc { font-size: 14px; color: var(--lgrey); line-height: 1.7; }
+    .clients-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 24px 32px; margin-top: 56px; align-items: center; }
+    .client-item { display: flex; align-items: center; justify-content: center; min-height: 72px; padding: 12px 0; }
+    .client-item img { display: block; width: auto; max-width: 100%; max-height: 3rem; opacity: 0.85; margin: 0 auto; }
+    .client-item img.sm { max-height: 1.5rem; }
+    .clients-footer { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--rule); display: flex; justify-content: center; }
+    .contact-intro { font-family: 'Inter Tight', Arial, sans-serif; font-size: clamp(32px, 4.5vw, 60px); font-weight: 400; color: var(--lgrey); margin-bottom: 16px; }
+    .contact-sub { font-size: 16px; color: var(--lgrey); margin-bottom: 64px; max-width: 480px; }
+    .contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; }
+    label { display: block; margin-bottom: 10px; font-size: 0.8333rem; font-weight: 700; color: var(--grey); }
+    input, textarea { width: 100%; background: var(--dark); border: 1px solid var(--rule); color: var(--white); padding: 14px 16px; font-size: 15px; font-family: Arial, Helvetica, sans-serif; outline: none; transition: border-color 0.2s; }
+    input:focus, textarea:focus { border-color: var(--lgrey); }
+    textarea { min-height: 130px; resize: vertical; }
+    .form-group { margin-bottom: 24px; }
+    .contact-alternatives { display: flex; flex-direction: column; gap: 32px; }
+    .alt-item { padding: 28px 0; border-top: 1px solid var(--rule); }
+    .alt-item:first-child { border-top: none; padding-top: 0; }
+    .alt-label { margin-bottom: 8px; display: block; }
+    .alt-value { font-family: 'Inter Tight', Arial, sans-serif; font-size: 20px; font-weight: 400; margin-bottom: 14px; color: var(--white); }
+    .alt-desc { font-size: 13px; color: var(--grey); margin-bottom: 18px; line-height: 1.5; }
+    footer { padding: 48px 0; border-top: 1px solid var(--rule); }
+    .footer-inner { display: flex; justify-content: space-between; align-items: flex-start; gap: 40px; flex-wrap: wrap; }
+    .footer-info p { font-size: 12px; color: var(--grey); margin: 0 0 6px; line-height: 1.6; }
+    .footer-info a { color: var(--grey); transition: color 0.2s; }
+    .footer-info a:hover { color: var(--lgrey); }
+    .footer-social { display: flex; gap: 16px; }
+    .footer-social a { color: var(--grey); transition: color 0.2s; }
+    .footer-social a:hover { color: var(--lgrey); }
+    .footer-eu img { max-height: 56px; opacity: 0.7; }
+    .footer-copy { font-size: 11px; color: var(--grey); margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--rule); }
+    @media (max-width: 900px) {
+      .container { padding: 0 24px; }
+      section { padding: 64px 0; }
+      .momento-inner, .contact-grid, .services-grid { grid-template-columns: 1fr; }
+      .clients-grid { grid-template-columns: repeat(2, 1fr); }
+      .navbar { padding: 0 24px; }
+      .navbar-links { display: none; }
+      .service-item { border-right: none; border-bottom: 1px solid var(--rule); padding: 32px 0; }
+      .service-item:last-child { border-bottom: none; }
+    }
+    @media (max-width: 560px) {
+      .hero-ctas { flex-direction: column; align-items: flex-start; }
+      .clients-grid { grid-template-columns: repeat(2, 1fr); }
+      .navbar-social { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="https://www.bodycopy.es" class="navbar-logo">
+      <img src="assets/logo.png" alt="Bodycopy - Agencia de Publicidad en Canarias">
+    </a>
+    <ul class="navbar-links">
+      <li><a href="https://www.bodycopy.es/blog">Blog</a></li>
+      <li><a href="https://www.bodycopy.es/contacto">Contacto</a></li>
+      <li><a href="https://repositorio.bodycopy.es/" target="_blank" rel="noopener">Repositorio</a></li>
+    </ul>
+    <div class="navbar-right">
+      <div class="navbar-social">
+        <a href="https://www.facebook.com/bodycopyslu" target="_blank" rel="noopener" aria-label="Facebook">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/bodycopyagency/" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="https://www.linkedin.com/company/bodycopyagencia/" target="_blank" rel="noopener" aria-label="LinkedIn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+        </a>
+      </div>
+      <a href="https://www.bodycopy.es/contacto" class="navbar-cta">Hablamos?</a>
+    </div>
+  </nav>
+
+  <section id="hero">
+    <div class="container">
+      <p class="hero-label">Agencia de publicidad 20 anos de experiencia</p>
+      <h1>Pensamiento creativo<br>para mercados turisticos...<br>rodeados de agua.</h1>
+      <div class="hero-ctas">
+        <a href="#contacto" class="btn">Formulario de contacto</a>
+        <a href="mailto:miguel@bodycopy.es" class="btn btn-outline">miguel@bodycopy.es</a>
+        <a href="https://wa.me/34617453941?text=Hola%20Miguel%2C%20me%20interesa%20conocer%20mas%20sobre%20Bodycopy." target="_blank" rel="noopener" class="btn btn-whatsapp">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="momento">
+    <div class="container">
+      <div class="momento-inner">
+        <div><p class="momento-label">El momento<br>es ahora</p></div>
+        <div class="momento-content">
+          <h2>Un equipo senior.<br>Una oportunidad real.</h2>
+          <p>El mercado no espera. Tampoco nosotros. Dos decadas trabajando para marcas exigentes nos han dado algo que no se improvisa: criterio, velocidad y un equipo senior que sabe exactamente que hace falta en cada momento.</p>
+          <div class="stats">
+            <div class="stat-item"><div class="stat-num">24</div><div class="stat-label">Anos de experiencia real</div></div>
+            <div class="stat-item"><div class="stat-num">+750</div><div class="stat-label">Campanas de publicidad</div></div>
+            <div class="stat-item"><div class="stat-num">+50</div><div class="stat-label">Marcas construidas desde cero</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="servicios">
+    <div class="container">
+      <div class="section-header">
+        <h2>Tres formas de trabajar juntos.</h2>
+        <span class="section-tag">Lo que hacemos</span>
+      </div>
+      <div class="services-grid">
+        <div class="service-item"><h3 class="service-title">Identidad de marca</h3><p class="service-desc">Branding completo para hoteles, residenciales y proyectos turisticos.</p></div>
+        <div class="service-item"><h3 class="service-title">Campanas publicitarias</h3><p class="service-desc">Del concepto a la produccion. Digital, exterior y audiovisual.</p></div>
+        <div class="service-item"><h3 class="service-title">Creatividad recurrente</h3><p class="service-desc">Equipo creativo externo continuo sin estructura interna.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="clientes">
+    <div class="container">
+      <div class="section-header">
+        <h2>Marcas que nos conocen.</h2>
+        <span class="section-tag">Algunos clientes</span>
+      </div>
+      <div class="clients-grid">
+        <div class="client-item"><img src="assets/gobcanarias.png" alt="Gobierno de Canarias"></div>
+        <div class="client-item"><img src="assets/mahou.png" alt="Mahou"></div>
+        <div class="client-item"><img src="assets/movistar.png" alt="Movistar"></div>
+        <div class="client-item"><img src="assets/binter.png" alt="Binter"></div>
+        <div class="client-item"><img src="assets/arehucas.png" alt="Arehucas"></div>
+        <div class="client-item"><img src="assets/cabtenerife.png" alt="Cabildo de Tenerife"></div>
+        <div class="client-item"><img src="assets/pastoybellota.png" alt="Pasto y Bellota"></div>
+        <div class="client-item"><img src="assets/aytosc.png" alt="Ayto. Santa Cruz"></div>
+      </div>
+      <div class="clients-footer">
+        <a href="https://repositorio.bodycopy.es/" target="_blank" rel="noopener" class="btn btn-outline">Ver nuestros proyectos</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto">
+    <div class="container">
+      <h2 class="contact-intro">Hablamos?</h2>
+      <p class="contact-sub">Cuentanos en que proyecto estas trabajando. Sin compromiso.</p>
+      <div class="contact-grid">
+        <form id="contact-form" action="https://hook.eu1.make.com/3iiyh53r23ujmry1484sluk86si5uin5" method="POST">
+          <div class="form-group"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required></div>
+          <div class="form-group"><label for="empresa">Empresa</label><input type="text" id="empresa" name="empresa" placeholder="Hotel, promotora, marca"></div>
+          <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="tu@correo.com" required></div>
+          <div class="form-group"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Cuentanos en que estas trabajando" required></textarea></div>
+          <button type="submit" class="btn">Enviar mensaje</button>
+        </form>
+        <div class="contact-alternatives">
+          <div class="alt-item">
+            <span class="alt-label">Correo directo</span>
+            <div class="alt-value"><a href="mailto:miguel@bodycopy.es">miguel@bodycopy.es</a></div>
+            <p class="alt-desc">Respondemos en menos de 24 horas.</p>
+          </div>
+          <div class="alt-item">
+            <span class="alt-label">WhatsApp</span>
+            <div class="alt-value">+34 617 453 941</div>
+            <p class="alt-desc">Para proyectos urgentes o una primera conversacion rapida.</p>
+            <a href="https://wa.me/34617453941?text=Hola%20Miguel%2C%20me%20interesa%20conocer%20mas%20sobre%20Bodycopy." target="_blank" rel="noopener" class="btn btn-whatsapp">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/></svg>
+              Abrir WhatsApp
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-inner">
+        <div class="footer-info">
+          <p><strong style="color:var(--lgrey)">Bodycopy</strong></p>
+          <p>+34 922 243 420 +34 922 249 255 <a href="mailto:info@bodycopy.es">info@bodycopy.es</a></p>
+          <p>C/ Maria Merida Perez, 6 bajo 38001 Santa Cruz de Tenerife Espana</p>
+          <p style="margin-top:12px"><a href="https://www.bodycopy.es/aviso-legal">Aviso Legal</a> <a href="https://www.bodycopy.es/poltica-de-privacidad">Politica de Privacidad</a></p>
+        </div>
+        <div>
+          <div class="footer-social">
+            <a href="https://www.facebook.com/bodycopyslu" target="_blank" rel="noopener" aria-label="Facebook"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg></a>
+            <a href="https://www.instagram.com/bodycopyagency/" target="_blank" rel="noopener" aria-label="Instagram"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg></a>
+            <a href="https://www.linkedin.com/company/bodycopyagencia/" target="_blank" rel="noopener" aria-label="LinkedIn"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          </div>
+          <div class="footer-eu" style="margin-top:24px"><img src="assets/eu-funded.png" alt="Financiado por la Union Europea"></div>
+        </div>
+      </div>
+      <p class="footer-copy">2002-2026, Bodycopy. Todos los derechos reservados</p>
+    </div>
+  </footer>
+
+  <script>
+    const headings = document.querySelectorAll('h1, h2');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => { if (entry.isIntersecting) entry.target.style.color = 'var(--lgrey)'; });
+    }, { threshold: 0.1 });
+    headings.forEach(h => observer.observe(h));
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
+      });
+    });
+  </script>
+</body>
+</html
