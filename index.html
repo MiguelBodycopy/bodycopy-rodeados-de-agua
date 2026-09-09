@@ -109,6 +109,10 @@
       .clients-grid { grid-template-columns: repeat(2, 1fr); }
       .navbar-social { display: none; }
     }
+    .hp { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .form-status { margin-top: 20px; font-size: 14px; line-height: 1.5; min-height: 1em; }
+    .form-status.ok { color: var(--lgrey); }
+    .form-status.error { color: #c0392b; }
   </style>
 </head>
 <body>
@@ -202,12 +206,14 @@
       <h2 class="contact-intro">¿Hablamos?</h2>
       <p class="contact-sub">Cuéntanos en qué proyecto estás trabajando. Sin compromiso.</p>
       <div class="contact-grid">
-        <form id="contact-form" action="https://hook.eu1.make.com/3iiyh53r23ujmry1484sluk86si5uin5" method="POST">
+        <form id="contact-form" action="/api/contacto" method="POST">
+          <div class="hp" aria-hidden="true"><label for="web">No rellenar</label><input type="text" id="web" name="web" tabindex="-1" autocomplete="off"></div>
           <div class="form-group"><label for="nombre">Nombre</label><input type="text" id="nombre" name="nombre" placeholder="Tu nombre" required></div>
           <div class="form-group"><label for="empresa">Empresa</label><input type="text" id="empresa" name="empresa" placeholder="Hotel, promotora, marca"></div>
           <div class="form-group"><label for="email">Email</label><input type="email" id="email" name="email" placeholder="tu@correo.com" required></div>
           <div class="form-group"><label for="mensaje">Mensaje</label><textarea id="mensaje" name="mensaje" placeholder="Cuéntanos en qué estás trabajando" required></textarea></div>
           <button type="submit" class="btn">Enviar mensaje</button>
+          <p id="form-status" class="form-status" role="status" aria-live="polite"></p>
         </form>
         <div class="contact-alternatives">
           <div class="alt-item">
@@ -263,6 +269,39 @@
         if (target) { e.preventDefault(); target.scrollIntoView({ behavior: 'smooth' }); }
       });
     });
+    const form = document.getElementById('contact-form');
+    if (form) {
+      const estado = document.getElementById('form-status');
+      const boton = form.querySelector('button[type="submit"]');
+      const fallo = 'No hemos podido enviar el mensaje. Escribenos a miguel@bodycopy.es y lo vemos.';
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        estado.className = 'form-status';
+        estado.textContent = 'Enviando\u2026';
+        boton.disabled = true;
+        try {
+          const r = await fetch(form.action, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(Object.fromEntries(new FormData(form)))
+          });
+          const d = await r.json().catch(() => ({}));
+          if (r.ok && d.ok) {
+            form.reset();
+            estado.className = 'form-status ok';
+            estado.textContent = 'Gracias. Hemos recibido tu mensaje y te contestamos en breve.';
+          } else {
+            estado.className = 'form-status error';
+            estado.textContent = (d && d.error) || fallo;
+          }
+        } catch (err) {
+          estado.className = 'form-status error';
+          estado.textContent = fallo;
+        } finally {
+          boton.disabled = false;
+        }
+      });
+    }
   </script>
 </body>
 </html
